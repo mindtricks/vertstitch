@@ -3,8 +3,9 @@
 local/
 # Real screen recordings + their approved results (they contain personal info)
 tests/real/
-# Claude Code local settings
+# Claude Code local settings and personal notes
 .claude/
+CLAUDE.local.md
 
 # --- Generated --------------------------------------------------------------------
 *.png
