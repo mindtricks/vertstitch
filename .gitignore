@@ -1,0 +1,20 @@
+# --- Personal: never committed -------------------------------------------------
+# Personal scratch files and outputs
+local/
+# Real screen recordings + their approved results (they contain personal info)
+tests/real/
+# Claude Code local settings
+.claude/
+
+# --- Generated --------------------------------------------------------------------
+*.png
+*.jpg
+*.mp4
+*.MP4
+*.mov
+*.MOV
+*.qt
+__pycache__/
+.pytest_cache/
+*.egg-info/
+.venv/
