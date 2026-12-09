@@ -18,6 +18,14 @@ python3 vertstitch.py VIDEO --show-seams --verbose   # debug a bad stitch
 
 - **Run `pytest` before every commit.** Don't commit unless it passes. Fixes for one
   kind of recording have broken another before; the suite exists to catch that.
+- **Never run or merge someone else's changes unreviewed.** Pull requests, patches or
+  branches from anyone other than the repository owner must have their full diff
+  reviewed before they are checked out, tested or merged. Running `pytest` or the script
+  on someone else's version executes their code on this machine, with its files and
+  GitHub login. Watch especially for changes to `tests/` (it runs code), new
+  dependencies, network access, shell commands, or anything touching files outside
+  the project. GitHub Actions are disabled on the repository; don't add workflows or
+  re-enable Actions unless the owner asks.
 - **Never commit or upload anything from `tests/real/` or `local/`.** They hold real
   screen recordings and personal outputs (status bar, notifications, feeds). Both are
   git-ignored; keep it that way, and don't attach their contents to issues or PRs.
